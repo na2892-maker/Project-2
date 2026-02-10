@@ -108,6 +108,14 @@ header{
     border-radius: 50%;
     object-fit: cover;
 }
+.middle h3{
+    color: #6CA651;
+    text-transform: capitalize;
+    font-size: 25px;
+    font-family: 'Clicker Script', cursive;
+    float: right;
+    margin-top: 27px;
+}
 .middle .middle-list .main-list{
     position: relative;
 }
@@ -782,6 +790,14 @@ header{
     height: 90px;
     border-radius: 50%;
     object-fit: cover;
+}
+.footer-site .part-2 h2{
+    color: #caf4d3;
+    text-transform: capitalize;
+    font-size: 35px;
+    font-family: 'Clicker Script', cursive;
+    margin-top: 80px;
+    margin-left: -120px;
 }
 .footer-site .part-2 a{
     display: block;
