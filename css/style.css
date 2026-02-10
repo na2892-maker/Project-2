@@ -797,7 +797,8 @@ header{
     font-size: 35px;
     font-family: 'Clicker Script', cursive;
     margin-top: 80px;
-    margin-left: -120px;
+    margin-left: -130px;
+    margin-right: -60px;
 }
 .footer-site .part-2 a{
     display: block;
